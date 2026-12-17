@@ -1,0 +1,67 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.pfp { width: 150px; height: 150px; border-radius: 50%; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.divider { height: 1px; background: rgba(255, 255, 255, 0.3); margin: 0 14px; width: 90%; }
+.search-container { position: relative; width: 90%; }
+.search-icon {
+  position: absolute; left: 15px; top: 50%; transform: translateY(-50%);
+  font-size: 18px; pointer-events: none; opacity: 0.7;
+}
+.input-search-user {
+  width: 100%; height: 45px; box-sizing: border-box;
+  padding-left: 45px; border: none; border-radius: 15px;
+  font-size: 16px; outline: none; font-family: "dop";
+  background: rgba(255, 255, 255, 0.15); color: white;
+}
+.input-search-user::placeholder { color: white; opacity: 0.7; }
+.div-top_clans { position: relative; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.head-div-viewClan {
+  position: relative; top: 5px; left: 5px; display: grid;
+  grid-template-columns: 60px 1fr 60px;
+  align-items: center; justify-items: center;
+  column-gap: 7px; padding: 10px 15px;
+}
+.head-text { font-size: 13px; color: rgb(255, 255, 255); font-family: "dop"; }
+.div-viewClan-main {
+  display: flex; flex-direction: column; gap: 10px;
+  border-radius: 15px; width: max-content; max-width: 380px;
+  max-height: 400px; overflow-y: auto; overflow-x: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+  font-family: "dop";
+}
+.div-viewClan {
+  display: grid; grid-template-columns: 60px 1fr 60px;
+  gap: 50px; padding: 10px 10px; align-items: center;
+  width: 380px; height: max-content;
+  border-left: none; border-right: none; border-top: none;
+  border-color: rgba(255, 255, 255, 0.4);
+  background: transparent; color: rgb(255, 255, 255);
+  font-family: "dop"; font-weight: bold;
+  pointer-events: none;
+  text-overflow: ellipsis; word-break: break-word;
+}
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

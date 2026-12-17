@@ -1,0 +1,51 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.pfp { width: 150px; height: 150px; border-radius: 50%; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.profile_divs { position: relative; display: flex; flex-direction: row; justify-content: flex-start; align-items: center; height: max-content; width: 90%; gap: 10px; }
+.profile_subdivs { position: relative; display: flex; flex-direction: column; justify-content: flex-start; height: max-content; margin: 0; gap: 5px; }
+.сабтекст { font-family: "dop"; color: rgb(185, 185, 185); font-size: 16px; margin: 0; }
+.текст-меню { color: white; font-size: 20px; font-family: "dop"; margin: 2px 0 0 0; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.prof_pics { width: 50px; height: 50px; padding: 5px; border: 4px solid rgb(255, 139, 43); border-radius: 20px; object-fit: cover; background-color: rgba(29, 29, 29, 0.5); }
+.divider { height: 1px; background: rgba(255, 255, 255, 0.3); margin: 0 14px; width: 90%; }
+.switch { position: relative; display: inline-block; width: 120px; height: 32px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 140, 0, 0.5);
+  border-radius: 999px; transition: all 0.3s ease;
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 10px rgba(255,140,0,0.15);
+}
+.slider::before {
+  content: ""; position: absolute; left: 3px; top: 3px;
+  width: 22px; height: 22px; border-radius: 50%; background: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 8px rgba(255,255,255,0.7), 0 2px 6px rgba(0,0,0,0.3);
+}
+.switch input:checked + .slider {
+  background: linear-gradient(135deg, #ff9d00, #ff6a00);
+  border-color: #ffb84d;
+  box-shadow: 0 0 15px rgba(255,140,0,0.5), inset 0 0 10px rgba(255,255,255,0.1);
+}
+.switch input:checked + .slider::before { transform: translateX(28px); }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

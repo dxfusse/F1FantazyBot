@@ -1,0 +1,22 @@
+.f1_logo { margin-top: 100px; width: 250px; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

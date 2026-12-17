@@ -1,0 +1,36 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.чаты {
+  position: relative; display: grid;
+  grid-template-columns: 10px 1fr;
+  padding: 10px 10px; align-items: center;
+  width: 380px; height: max-content;
+  border-left: none; border-right: none;
+  border-color: rgba(255, 255, 255, 0.2);
+  background: transparent; transition: all 0.4s ease;
+  color: rgb(255, 255, 255);
+  font-family: "dop"; font-weight: bold;
+  text-overflow: ellipsis; word-break: break-word;
+}
+.чаты:hover { background-color: rgba(255, 255, 255, 0.4); }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

@@ -1,0 +1,47 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.faq-item { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); border-radius: 16px; overflow: hidden; }
+.faq-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px; cursor: pointer; color: white;
+  font-family: "dop"; font-weight: bold;
+}
+.faq-toggle {
+  background: none; border: none; color: white;
+  font-size: 18px; transition: transform 0.3s ease;
+}
+.faq-item.open .faq-toggle { transform: rotate(180deg); }
+.faq-body {
+  max-height: 0; overflow: auto;
+  scrollbar-width: none; -ms-overflow-style: none;
+  padding: 0 14px; color: white;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  font-family: "dop";
+}
+.faq-item.open .faq-body { max-height: 200px; padding: 10px 14px 14px; }
+.faq-divider {
+  height: 1px; background: rgba(255, 255, 255, 0.3);
+  margin: 0 14px; opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.faq-item.open .faq-divider { opacity: 1; }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

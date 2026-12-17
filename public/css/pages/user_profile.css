@@ -1,0 +1,75 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.сабтекст { font-family: "dop"; color: rgb(185, 185, 185); font-size: 16px; margin: 0; }
+.сабтекст2 { font-family: "dop"; color: rgb(185, 185, 185); font-size: 10px; margin: 0; }
+.текст1 { margin: 0; font-size: 16px; color: rgb(255, 255, 255); font-family: "dop"; }
+.absolute { position: absolute; top: 10px; left: 15px; font-family: "dop"; color: rgb(255, 255, 255); font-size: 16px; }
+.up_меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 15px; width: 90%; height: max-content; max-width: 450px;
+  padding: 20px 5px 20px 5px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.up_меню2 {
+  display: flex; flex-direction: row; gap: 5px;
+  justify-content: space-between; align-items: center;
+  border-radius: 15px; width: 90%; height: max-content; max-width: 450px;
+  padding: 5px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+.profile_divs2 {
+  position: relative; display: flex; flex-wrap: wrap; flex-direction: row;
+  justify-content: flex-start; align-items: top;
+  height: max-content; width: 90%; gap: 10px;
+  overflow-wrap: anywhere;
+}
+.profile_subdivs2 {
+  position: relative; display: flex; flex-direction: column; flex-wrap: wrap;
+  justify-content: flex-start; align-items: flex-start;
+  gap: 10px; overflow-wrap: anywhere;
+}
+.profile_subdivs21 {
+  position: relative; display: flex; flex-direction: column; flex-wrap: wrap;
+  justify-content: flex-start; align-items: flex-start;
+  gap: 10px; overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .profile_subdivs21 { max-width: 150px; }
+}
+.profile_subdivs2 p { margin: 0; }
+.profile_divs_grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; width: 90%; }
+@media (max-width: 480px) { .profile_divs_grid { gap: 5px; } }
+.statistics_div {
+  position: relative; display: flex; flex-direction: column; gap: 2px;
+  justify-content: center; align-items: center; text-align: center;
+  border-radius: 15px; width: 40px; height: 70px; padding: 20px 20px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 140, 0, 0.5);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+  font-family: "dop"; color: rgb(185, 185, 185); font-size: 14px;
+}
+@media (max-width: 480px) { .statistics_div { width: 35px; left: -10px; } }
+.another_subdiv { display: flex; flex-direction: row; align-items: flex-end; gap: 5px; }
+.prof_img { width: 30px; height: 30px; }
+.prof_img2 { width: 20px; height: 20px; }
+.up_photo { width: 100px; border-radius: 15px; border: 1px solid rgb(199, 109, 0); }
+.up_name { max-width: 250px; font-size: 24px; color: white; font-family: "dop"; overflow-wrap: anywhere; }
+.up_team_photo { width: 140px; }
+.div_razdelitel { align-self: stretch; width: 3px; border-radius: 10px; background: rgba(255,255,255,0.65); box-shadow: 0 0 10px rgba(255,255,255,0.4); }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

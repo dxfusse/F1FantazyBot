@@ -1,0 +1,118 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.div-top_players { position: relative; display: flex; flex-direction: row; gap: 10px; align-items: flex-end; }
+.top-player-card {
+  position: relative; display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  width: 120px; gap: 10px; padding: 10px; border-radius: 15px;
+  backdrop-filter: blur(20px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%);
+  overflow: hidden; transition: all 0.3s ease;
+  overflow-wrap: anywhere; text-align: center;
+}
+.top-player-card:hover { transform: translateY(-5px); }
+.top-player-card.gold {
+  padding-top: 30px;
+  border: 2px solid rgba(255, 210, 80, 0.9);
+  box-shadow: 0 0 35px rgba(255,190,50,0.7), 0 0 80px rgba(255,190,50,0.35), inset 0 0 30px rgba(255,210,80,0.15);
+}
+.top-player-card.silver {
+  padding-top: 20px;
+  border: 2px solid rgba(230, 230, 240, 0.9);
+  box-shadow: 0 0 30px rgba(255,255,255,0.45), 0 0 70px rgba(255,255,255,0.15), inset 0 0 25px rgba(255,255,255,0.08);
+}
+.top-player-card.bronze {
+  border: 2px solid rgba(255, 170, 120, 0.9);
+  box-shadow: 0 0 30px rgba(255,150,100,0.45), 0 0 70px rgba(255,120,60,0.15), inset 0 0 25px rgba(255,150,100,0.08);
+}
+.photo_top_players { width: 60px; border-radius: 20px; }
+.top-player-score {
+  position: relative; display: flex; justify-content: center; align-items: center;
+  padding: 0 15px; border-radius: 15px;
+  font-family: "dop"; font-size: 18px; color: white;
+  background: rgba(0, 180, 255, 0.15);
+  border: 2px solid rgba(0, 220, 255, 0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.1), 0 0 15px rgba(0,220,255,0.3);
+}
+.top-player-score.gold {
+  background: rgba(255, 190, 0, 0.15);
+  border: 2px solid rgba(255, 210, 80, 0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.1), 0 0 20px rgba(255,190,0,0.5);
+}
+.top-player-score.silver {
+  background: rgba(255,255,255,0.08);
+  border: 2px solid rgba(220,220,220,0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 15px rgba(255,255,255,0.25);
+}
+.top-player-score.bronze {
+  background: rgba(255,140,80,0.08);
+  border: 2px solid rgba(255,170,120,0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 15px rgba(255,150,100,0.25);
+}
+.search-container { position: relative; width: 90%; }
+.search-icon {
+  position: absolute; left: 15px; top: 50%; transform: translateY(-50%);
+  font-size: 18px; pointer-events: none; opacity: 0.7;
+}
+.input-search-user {
+  width: 100%; height: 45px; box-sizing: border-box;
+  padding-left: 45px; border: none; border-radius: 15px;
+  font-size: 16px; outline: none; font-family: "dop";
+  background: rgba(255, 255, 255, 0.15); color: white;
+}
+.input-search-user::placeholder { color: white; opacity: 0.7; }
+.div-userContainer-rating {
+  display: flex; flex-direction: column; gap: 10px;
+  justify-content: flex-start; border-radius: 30px;
+  max-width: 380px; max-height: 400px;
+  overflow-x: hidden; scrollbar-width: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.head-div-rating {
+  position: relative; top: 5px; display: grid;
+  grid-template-columns: 100px 110px 1fr 1fr;
+  column-gap: 7px; padding: 10px 15px;
+  font-size: 14px; opacity: 0.8;
+}
+.head-text { font-size: 13px; color: rgb(255, 255, 255); font-family: "dop"; }
+.button-rating {
+  position: relative; display: grid;
+  grid-template-columns: 80px 1fr 80px 60px;
+  padding: 10px 10px; align-items: center;
+  width: 100%; height: max-content;
+  border-left: none; border-right: none;
+  border-color: rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: rgb(255, 255, 255);
+  font-family: "dop"; font-weight: bold;
+  transition: all 0.4s ease;
+}
+.button-rating:hover {
+  background: rgba(255,255,255,0.08);
+  border: 2px solid rgba(220,220,220,0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 15px rgba(255,255,255,0.25);
+}
+.place-clans { position: relative; right: 0%; bottom: 0%; color: white; font-size: 20px; font-family: "dop"; font-weight: bold; }
+.div-userInfoRating {
+  display: flex; flex-direction: row; gap: 50px; padding: 15px;
+  justify-content: center; border-radius: 15px;
+  width: 100%; max-width: 380px; height: max-content;
+  overflow-wrap: anywhere; max-height: 100px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }

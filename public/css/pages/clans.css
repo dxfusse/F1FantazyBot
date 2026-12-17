@@ -1,0 +1,136 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.баланс { margin: 0; font-size: 20px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.div-top_clans { position: relative; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.head-div-clans {
+  position: relative; display: grid;
+  grid-template-columns: 60px 1.5fr 1fr 1fr 1fr;
+  column-gap: 7px; padding: 0px 10px 0px 10px;
+  font-size: 14px; margin: 0; max-width: 350px;
+}
+.head-text { font-size: 13px; color: rgb(255, 255, 255); font-family: "dop"; }
+.clan-top-card {
+  position: relative; display: grid; align-items: center;
+  grid-template-columns: 80px 1.5fr 1.5fr 1fr 1fr;
+  width: 390px; min-height: 80px; padding: 12px 18px;
+  border-radius: 22px; background: rgba(30, 15, 40, 0.55);
+  backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+  overflow: hidden; transition: all 0.3s ease;
+}
+.clan-top-card:hover { transform: scale(1.05); }
+.clan-top-card.gold {
+  border: 2px solid rgba(255, 205, 90, 0.8);
+  box-shadow: 0 0 10px rgba(255,200,80,0.9), 0 0 25px rgba(255,190,50,0.5), inset 0 0 20px rgba(255,210,80,0.12);
+  background: linear-gradient(90deg, rgba(255,210,80,0.18), transparent 40%, transparent 60%, rgba(255,210,80,0.08));
+}
+.clan-top-card.silver {
+  border: 2px solid rgba(235,235,245,0.8);
+  box-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(255,255,255,0.35), inset 0 0 20px rgba(255,255,255,0.08);
+  background: linear-gradient(90deg, rgba(255,255,255,0.12), transparent 40%, transparent 60%, rgba(255,255,255,0.05));
+}
+.clan-top-card.bronze {
+  border: 2px solid rgba(255,170,110,0.8);
+  box-shadow: 0 0 10px rgba(255,170,110,0.8), 0 0 20px rgba(255,140,80,0.35), inset 0 0 20px rgba(255,160,100,0.08);
+  background: linear-gradient(90deg, rgba(255,170,110,0.12), transparent 40%, transparent 60%, rgba(255,170,110,0.05));
+}
+.photo_top_clans { width: 70px; border-radius: 20px; }
+.text-clanCard { font-family: "dop"; color: white; font-size: 16px; }
+.top-player-score {
+  position: relative; display: flex; justify-content: center; align-items: center;
+  padding: 0 15px; border-radius: 15px;
+  font-family: "dop"; font-size: 18px; color: white;
+  background: rgba(0, 180, 255, 0.15);
+  border: 2px solid rgba(0, 220, 255, 0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.1), 0 0 15px rgba(0,220,255,0.3);
+}
+.top-player-score.gold {
+  background: rgba(255, 190, 0, 0.15);
+  border: 2px solid rgba(255, 210, 80, 0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.1), 0 0 20px rgba(255,190,0,0.5);
+}
+.top-player-score.silver {
+  background: rgba(255,255,255,0.08);
+  border: 2px solid rgba(220,220,220,0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 15px rgba(255,255,255,0.25);
+}
+.top-player-score.bronze {
+  background: rgba(255,140,80,0.08);
+  border: 2px solid rgba(255,170,120,0.8);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05), 0 0 15px rgba(255,150,100,0.25);
+}
+.div-createTeam {
+  display: flex; flex-direction: column; gap: 10px; padding: 20px 20px;
+  justify-content: flex-start; border-radius: 30px;
+  width: max-content; max-width: 350px; max-height: 400px;
+  overflow: auto; overflow-x: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.button-clans {
+  position: relative; display: grid;
+  grid-template-columns: 80px 1.5fr 1.5fr 1fr 1fr;
+  padding: 10px 10px; align-items: center;
+  width: 350px; height: max-content;
+  border-left: none; border-right: none; border-top: none;
+  border-color: rgba(255, 255, 255, 0.2);
+  background: transparent; transition: all 0.4s ease;
+  text-overflow: ellipsis; word-break: break-word;
+}
+.button-clans:hover { transform: scale(1.05); }
+.footer-twoButtons {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 10px; border-radius: 15px; padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.button-forFooter {
+  height: 50px; width: 350px; background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2); border-radius: 15px;
+  transition: all 0.4s ease; font-family: "dop";
+}
+.button-forFooter:hover { transform: scale(1.05); background: rgba(255, 255, 255, 0.6); }
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }
+.div-createClan {
+  display: flex; flex-direction: column; gap: 10px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-color: rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+.inputs {
+  width: 380px; height: max-content;
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px 20px;
+}

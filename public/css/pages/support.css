@@ -1,0 +1,47 @@
+.меню-текст { font-size: 30px; color: rgb(255, 255, 255); font-family: "dop"; font-weight: bold; }
+.меню {
+  display: flex; flex-direction: column; gap: 15px;
+  justify-content: center; align-items: center;
+  border-radius: 30px; width: max-content; height: max-content; max-width: 350px;
+  padding: 20px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(255,255,255,0.08), inset 0 0 20px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+}
+.меню button { max-width: 300px; }
+.фон-переписки {
+  display: flex; flex-direction: column; gap: 15px;
+  border-radius: 10px; width: 340px; height: 400px;
+  padding: 20px 20px; background: rgb(255, 255, 255);
+  overflow: auto;
+}
+.синее-смс {
+  position: relative; align-self: flex-end;
+  border-radius: 10px; width: max-content; max-width: 300px; max-height: 100px;
+  padding: 10px 10px; background: rgb(158, 244, 255);
+  margin-bottom: 5px;
+}
+.серое-смс {
+  position: relative; align-self: flex-start;
+  border-radius: 10px; width: max-content; max-width: 300px; max-height: 100px;
+  padding: 10px 10px; background: rgb(226, 226, 226);
+  margin-bottom: 5px;
+}
+.текст-смс { color: rgb(0, 0, 0); font-family: "dop"; font-size: 14px; margin-bottom: 10px; }
+.время-смс { position: relative; bottom: 2px; align-self: flex-start; color: rgb(153, 153, 153); font-family: "dop"; font-size: 10px; }
+.инпут-поддержка {
+  width: 360px; height: 70px; padding: 12px;
+  font-size: 16px; color: rgb(0, 0, 0); font-family: "dop";
+  border: 1px solid #000000; border-radius: 8px; resize: none;
+}
+.кнопка-меню {
+  position: relative; height: 50px; width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white; font-size: 20px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px; transition: all 0.4s ease;
+  font-family: "dop"; margin: 0px;
+}
+.кнопка-меню:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.6); }
